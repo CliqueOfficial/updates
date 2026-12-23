@@ -1,6 +1,7 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: home
+title: Latest Updates
+layout: collection
+collection: changelog
+sort_by: date
+sort_order: reverse
 ---
